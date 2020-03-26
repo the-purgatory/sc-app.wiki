@@ -39,4 +39,4 @@ export default {
 ```
 
 * After all the things above, we needed specific version and kebab name for directory
-  `react-native init ProjectName --version react-native@0.57-stable --directory project-name`
+  `react-native init SemanticChat --version react-native@0.57-stable --directory sc-app --title "Semantic Chat"`
