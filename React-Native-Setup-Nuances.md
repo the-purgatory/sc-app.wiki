@@ -1,3 +1,4 @@
+* Be sure to use `node --version` -> `12.16.1`
 * Follow [React Native Setup Docs](https://reactnative.dev/docs/environment-setup) thoroughly for **Android**.
   * Keep in mind the version to use for JAVA.
   * Don't forget to install watchman.
