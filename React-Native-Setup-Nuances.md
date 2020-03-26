@@ -38,5 +38,9 @@ export default {
 };
 ```
 
-* After all the things above, we needed specific version and kebab name for directory
-  `react-native init SemanticChat --version react-native@0.57-stable --directory sc-app --title "Semantic Chat"`
+* After all the things above, we needed specific version and kebab (hyphenated) name for the directory
+  `react-native init SemanticChat --version react-native@0.61.0 --directory sc-app --title "Semantic Chat"`
+* Go to directory - 
+  * In one terminal run `react-native start`
+  * In another use `react-native run-android`
+* For connecting device and development server follow this [doc](https://reactnative.dev/docs/running-on-device)
