@@ -1,1 +1,1 @@
-Welcome to the sc-app wiki!
+Check the links on right ->
