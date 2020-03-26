@@ -39,8 +39,11 @@ export default {
 ```
 
 * After all the things above, we needed specific version and kebab (hyphenated) name for the directory
-  `react-native init SemanticChat --version react-native@0.61.0 --directory sc-app --title "Semantic Chat"`
-* Go to directory - 
+  `react-native init SemanticChat --version react-native@0.61.3`
+* Install stable release of [react-native-debugger](https://github.com/jhen0409/react-native-debugger)
+* Go to the directory - 
   * In one terminal run `react-native start`
   * In another use `react-native run-android`
 * For connecting device and development server follow this [doc](https://reactnative.dev/docs/running-on-device)
+* adb -s <DEVICE_ID> reverse tcp:8081 tcp:8081 works because Chrome debugger and react-native debugger both are listening on port 8081
+* For RND - close chrome debugger, run RND and refresh App
