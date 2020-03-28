@@ -5,4 +5,4 @@
 ![ankushjamdagani](https://avatars2.githubusercontent.com/u/13179262?s=40&v=4) | [Ankush Jamdagani](github.com/ankushjamdagani) 🐸 | Web App & Backend
 ![rashmisangwan](https://avatars0.githubusercontent.com/u/27778168?s=40&v=4) | [Rashmi Sangwan](github.com/rashmisangwan) 🐼 | Data Science
 
-`Copyright [2020] [The Purgatory]`
+Copyright [2020] [The Purgatory]
